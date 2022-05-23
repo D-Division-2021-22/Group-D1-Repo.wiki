@@ -1,6 +1,6 @@
 # 1.PROBLEM DEFINITION
 ## Need Statement:
-Due to increase in covid cases during pandemic, to maintain social distance, a clinic wanted to install automatic medical kit outside clinic.
+A belgaum based small scale industry wishes to have an automatic first aid dispensing system.
 ### 1.1 Question And Answer
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |------|---------|-------|---------|--------|----------|
