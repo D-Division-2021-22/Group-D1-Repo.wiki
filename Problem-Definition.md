@@ -1,3 +1,7 @@
+# 1.PROBLEM DEFINITION
+## Need Statement:
+Due to increase in covid cases during pandemic, to maintain social distance, a clinic wanted to install automatic medical kit outside clinic.
+### 1.1 Question And Answer
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |------|---------|-------|---------|--------|----------|
 |1|Automatic or manual|Semi automatic(command based)|Yes|
@@ -20,8 +24,11 @@
 |18|What special features you need|Bp,O2 level, monitoring device(free)|  |Yes|
 |19|Any indication after to add items|Yes, sound or alarm|  |Yes|
 |20|What is time limit|Under one month(60 days)|  |  |Yes|
+### Problem Definition version 1.2:
+Make a semi-automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2ft, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
 
-# PROBLEM DEFINITION
 
-## Automatic Medical Kit
+
+
+
 
