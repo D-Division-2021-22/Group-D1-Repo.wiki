@@ -10,7 +10,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |06|Any kind of indications after each use?|sms or mail||yes|
 |07|Any special features?|it should also measure temperature||yes|
 |08|What all components need to be fitted?|bandages and few types of pills|yes|
-|09|Do you need any emergency indication?|yes through sms to specified guardian||yes|
+|09|Do you need any emergency indication?|yes through sms to owner||yes|
 |10|Mode of control command?|bluetooth||yes|
 |11|What material should the outerbody be made of?|acrylic sheet|yes|
 |12|What mechanism would you prefer,belt or motor?|anything is ok|yes|
@@ -19,6 +19,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |15|What is the budget?|Rs 3500|||yes|
 |16|Time limit for end product?|60 days|||yes|
 |17|Any indications after each use in machine?|beep sound or led lights||yes|
+|18|Any indications after emptying of medicines?|yes(through any convenient means)||yes|
 
 
 ##  PROBLEM DEFINITION 1.2
