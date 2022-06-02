@@ -1,7 +1,9 @@
 # Function tree
+![Screenshot (2)](https://user-images.githubusercontent.com/105409609/171557673-0292ae7a-616b-4458-85f2-b72ef3876995.png)
 
 
 # Function clustering
+![Screenshot (2)](https://user-images.githubusercontent.com/105409609/171558075-53fb9a79-18e8-4d37-a1ba-930925f9d972.png)
 
 
 # Morphological Chart
