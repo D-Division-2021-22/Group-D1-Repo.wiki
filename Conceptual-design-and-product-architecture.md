@@ -18,20 +18,20 @@
 ### TASK 1-ASSIGN WEIGHTS TO THE OBJECTS
 |OBJECTIVES|WEIGHTS|
 |----------|-------|
-|Safety||
-|Ease of use||
-|Cost||
-|Use of standart parts||
-|Portability||
+|Safety|6|
+|Ease of use|6|
+|Cost|5|
+|Use of standart parts|8|
+|Portability|3|
 
 ### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|-------|--------|
-|Safety||||||
-|Ease of use||||||
-|Portability||||||
-|Use of standard parts||||||
-|Cost||||||
+|Safety|6|||||
+|Ease of use|6|||||
+|Portability|3|||||
+|Use of standard parts|8|||||
+|Cost|5|||||
 
 
 
