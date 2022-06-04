@@ -32,6 +32,9 @@
 |Portability|3|||||
 |Use of standard parts|8|||||
 |Cost|5|||||
+|score(+)||||||
+|score(-)||||||
+|Total||||||
 
 
 
