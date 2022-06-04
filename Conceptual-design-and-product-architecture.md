@@ -24,6 +24,15 @@
 |Use of standart parts||
 |Portability||
 
+### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN
+|Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
+|-----------------|-------|--------|--------|-------|--------|
+|Safety||||||
+|Ease of use||||||
+|Portability||||||
+|Use of standard parts||||||
+|Cost||||||
+
 
 
 
