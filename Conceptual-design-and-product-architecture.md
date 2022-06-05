@@ -36,6 +36,30 @@
 |score(-)||||||
 |Total||||||
 
+# Subsystem interaction details
+|pill dispensing|Temperature monitoring|Bandage dispensing|indications|
+|----------|----------|----------|----------|
+|Energy||||
+|Data|||yes|
+|Material||||
+
+|Temperature monitoring|pill dispensing|Bandage despensing|indications|
+|----------|----------|----------|----------|
+|Energy||||
+|Data|||yes|
+|Material||||
+
+|Bandage dispensing|Pill dispensing|Temperature monitoring|indications|
+|----------|----------|----------|----------|
+|Energy||||
+|Data||||
+|Material||||
+
+|indications|pill dispensing|temperature monitoring|bandage dispensing|
+|----------|----------|----------|----------|
+|Energy||||
+|Data|yes|yes||
+|Material||||
 
 
 
