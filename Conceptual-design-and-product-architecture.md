@@ -36,7 +36,7 @@
 |score(-)||||||
 |Total||||||
 
-# Subsystem interaction details
+# SUBSYSTEM INTERACTION DETAILS
 |pill dispensing|Temperature monitoring|Bandage dispensing|indications|
 |----------|----------|----------|----------|
 |Energy||||
