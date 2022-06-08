@@ -30,23 +30,23 @@
 |Safety|6|
 |Ease of use|6|
 |Cost|5|
-|Use of standart parts|8|
+|Use of standard parts|8|
 |Portability|3|
 
 ### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN                 
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|-------|--------|
-|Safety|6|||||
-|Ease of use|6|||||
-|Portability|3|||||
-|Use of standard parts|8|||||
-|Cost|5|||||
-|score(+)||||||
-|score(-)||||||
-|Total||||||
+|Safety|6|++|++|++|datum|
+|Ease of use|6|0|0|0|datum|
+|Portability|3|+|-|+|datum|
+|Use of standard parts|8|++|+|+|datum|
+|Cost|5|--|+|-|datum|
+|score(+)||31|25|23|--|
+|score(-)||-10|-3|-5|--|
+|Total||21|22|18|0|
 
 # SUBSYSTEM INTERACTION DETAILS
-|pill dispensing|Temperature monitoring|Bandage dispensing|indications|
+|pill dispensing |Temperature monitoring |Bandage dispensing |Indications|
 |----------|----------|----------|----------|
 |Energy||||
 |Data|||yes|
@@ -58,19 +58,20 @@
 |Data|||yes|
 |Material||||
 
-|Bandage dispensing|Pill dispensing|Temperature monitoring|indications|
+|Bandage dispensing |Pill dispensing |Temperature monitoring |Indications|
 |----------|----------|----------|----------|
 |Energy||||
 |Data||||
 |Material||||
 
-|indications|pill dispensing|temperature monitoring|bandage dispensing|
+|indications |pill dispensing |temperature monitoring |bandage dispensing|
 |----------|----------|----------|----------|
 |Energy||||
 |Data|yes|yes||
 |Material||||
 
-
+### Task3-Justification for the scores given
+![Screenshot (6)](https://user-images.githubusercontent.com/105409974/172693916-c2c4eafd-9a85-4800-8305-92fc05b33c68.png)
 
 
 
