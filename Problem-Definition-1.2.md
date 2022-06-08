@@ -24,3 +24,5 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 ##  PROBLEM DEFINITION 1.2
 A semiautomated medical kit dispensing machine that runs on battery,stores upto four different kinds of medicines and runs on battery.It should be portable and should measure temperature of user along with updating the status to guardian through sms or mail.Outer body is made of acrylic sheets and should run on bluetooth controls.Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
+
+
