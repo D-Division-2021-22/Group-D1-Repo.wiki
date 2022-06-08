@@ -25,4 +25,10 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 A semiautomated medical kit dispensing machine that runs on battery,stores upto four different kinds of medicines and runs on battery.It should be portable and should measure temperature of user along with updating the status to guardian through sms or mail.Outer body is made of acrylic sheets and should run on bluetooth controls.Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
 
+# CONCEPT DESIGN
+
+![1st](https://user-images.githubusercontent.com/105409974/172680291-41f3f94f-5245-43b9-9c07-a8c5813ced90.png)
+
+![2nd](https://user-images.githubusercontent.com/105409974/172680321-6ff5ee47-464f-4d10-8ff8-b717b0542bbb.png)
+
 
