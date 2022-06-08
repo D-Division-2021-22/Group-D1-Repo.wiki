@@ -16,6 +16,7 @@
 
 # ENGINEERING DESIGN-3
 ### TASK 1-ASSIGN WEIGHTS TO THE OBJECTS
+                      
 |OBJECTIVES|WEIGHTS|
 |----------|-------|
 |Safety|6|
@@ -24,7 +25,7 @@
 |Use of standart parts|8|
 |Portability|3|
 
-### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN
+### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN                 
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|-------|--------|
 |Safety|6|||||
@@ -62,22 +63,7 @@
 |Material||||
 
 
-# CONCEPT GENERATION
-### Concept 1
-
-![concept 1](https://user-images.githubusercontent.com/105409974/172670434-f8610a33-a658-4953-844c-3b3411274336.jpeg)
-
-### Concept 2
-
-![concept 2](https://user-images.githubusercontent.com/105409974/172670595-3d7bb946-aa5c-426b-880b-ecc5fbe799d1.jpeg)
-
-### Concept 3
-
-![concept 3](https://user-images.githubusercontent.com/105409974/172670651-f7c36658-ab76-4920-a527-f8d5d866fa88.jpeg)
-
-### Concept 4
-![concept 4](https://user-images.githubusercontent.com/105409974/172672345-8142ca5b-4a09-4502-a5b8-1bc0ab715602.jpeg)
 
 
 
- 
+
