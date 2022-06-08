@@ -1,6 +1,6 @@
 # 1.PROBLEM DEFINITION
 ## Need Statement:
-A belgaum based small scale industry wishes to have an automatic first aid dispensing system.
+A Belgaum based small scale industry wishes to have an automatic first aid dispensing system.
 ### 1.1 Question And Answer
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |------|---------|-------|---------|--------|----------|
@@ -28,23 +28,23 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |1|Automatic OR Manual Machine|
 |2|Cosmetic Construction|
 ### Identify Constraints
-|SI.NO.|Constaints|
-|------|----------|
-|1|Cost of the machine should be less than 3500|
-|2|2 Cubic Feet Length|
-|3|Machine should be transparent (all the items must be observed)|
+|SI.NO.|Constraints|
+|------|-----------|
+|1|Cost of the machine should be less than rupees 3500|
+|2|2 Cubic Feet Volume|
+|3|Machine should be transparent (all the items must be visible)|
 |4|Atleast 4 components should be in the machine at a time|
-|5|it must be made within 60 Days|
+|5|It must be made within 60 Days|
 ### Establish Fuctions
 |SI NO.|Functions|
 |------|---------|
 |1|Portable or wall mounted|
-|2|Battery based or Electronics Based|
+|2|Battery based or Electrcity Based|
 |3|It should be operated through buttons|
 |4|How much it can dispense at a time|
 |5|Light indication or sound|
-|6|LCD Display|
-|7|Some Special features Bp O2,Monitoring Device|
+|6|LCD |
+|7|Some Special features like Bp and O2 Monitoring Device|
 
 
 
