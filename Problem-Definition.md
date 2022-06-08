@@ -26,6 +26,14 @@ A belgaum based small scale industry wishes to have an automatic first aid dispe
 |20|What is time limit|Under one month(60 days)|  |  |Yes|
 ### Problem Definition version 1.2:
 Make a semi-automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2ft, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
+### Identify Constraints
+|SI.NO.|Constaints|
+|------|----------|
+|1|Cost of the machine should be less than 3500|
+|2|2 Cubic Feet Length|
+|3|Machine should be transparent (all the items must be observed)|
+|4|Atleast 4 components should be in the machine at a time|
+|5|it must be made within 60 Days|
 
 
 
