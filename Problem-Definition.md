@@ -26,11 +26,7 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |SI.NO.|Objectives|
 |------|----------|
 |1|Automatic OR Manual Machine|
-|2|
-
-
-
-
+|2|Cosmetic Construction|
 ### Identify Constraints
 |SI.NO.|Constaints|
 |------|----------|
