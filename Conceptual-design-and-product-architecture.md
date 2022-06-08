@@ -62,10 +62,18 @@
 |Material||||
 
 
+# CONCEPT GENERATION
+### Concept 1
 
+![concept 1](https://user-images.githubusercontent.com/105409974/172670434-f8610a33-a658-4953-844c-3b3411274336.jpeg)height="200",width="150"
 
+### Concept 2
 
+![concept 2](https://user-images.githubusercontent.com/105409974/172670595-3d7bb946-aa5c-426b-880b-ecc5fbe799d1.jpeg)
 
+### Concept 3
+
+![concept 3](https://user-images.githubusercontent.com/105409974/172670651-f7c36658-ab76-4920-a527-f8d5d866fa88.jpeg)
 
 
  
