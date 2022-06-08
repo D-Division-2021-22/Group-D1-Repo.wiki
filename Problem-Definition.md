@@ -31,7 +31,16 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |3|Machine should be transparent (all the items must be observed)|
 |4|Atleast 4 components should be in the machine at a time|
 |5|it must be made within 60 Days|
-
+### Establish Fuctions
+|SI NO.|Functions|
+|------|---------|
+|1|Portable or wall mounted|
+|2|Battery based or Electronics Based|
+|3|It should be operated through buttons|
+|4|How much it can dispense at a time|
+|5|Light indication or sound|
+|6|LCD Display|
+|7|Some Special features Bp O2,Monitoring Device|
 
 
 
