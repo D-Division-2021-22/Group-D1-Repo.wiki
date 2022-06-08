@@ -65,7 +65,7 @@
 # CONCEPT GENERATION
 ### Concept 1
 
-![concept 1](https://user-images.githubusercontent.com/105409974/172670434-f8610a33-a658-4953-844c-3b3411274336.jpeg)height="200",width="150"
+![concept 1](https://user-images.githubusercontent.com/105409974/172670434-f8610a33-a658-4953-844c-3b3411274336.jpeg)
 
 ### Concept 2
 
@@ -74,6 +74,10 @@
 ### Concept 3
 
 ![concept 3](https://user-images.githubusercontent.com/105409974/172670651-f7c36658-ab76-4920-a527-f8d5d866fa88.jpeg)
+
+### Concept 4
+![concept 4](https://user-images.githubusercontent.com/105409974/172672345-8142ca5b-4a09-4502-a5b8-1bc0ab715602.jpeg)
+
 
 
  
