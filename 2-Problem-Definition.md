@@ -32,7 +32,7 @@ Make a Automatic device(medical kit) which is automated,wall mounted, which shou
 |------|-----------------------|-----------|
 |1|Weight of the Machine|(Lightweight) It should be easy to carry around|
 |2|Dispensing|Dispense one item at a time|
-|3|Cost|Machine should be buit within the budget|
+|3|Cost|Machine should be built within the budget|
 |4|Materials to be used|Materials used should be light weight and Eco Friendly(Acrylic Sheet)|
 
 
@@ -47,17 +47,17 @@ Make a Automatic device(medical kit) which is automated,wall mounted, which shou
 |SL.NO.|Constraints|
 |------|-----------|
 |1|Cost of the machine should be less than rupees 3500|
-|2|Dimensions 2*2 ft|
+|2|Dimensions 2*2*2 ft|
 |3|Machine should be transparent (all the items must be visible)|
 |4|Atleast 4 components should be in the machine at a time|
 |5|It must be made within 60 Days|
 ### Establish Functions
 |SL NO.|Functions|
 |------|---------|
-|1|Portable or wall mounted|
-|2|Battery based or Electricity Based|
-|3|It should be operated through buttons|
-|4|How much it can dispense at a time|
+|1|Portable|
+|2|Battery based/Electricity Based|
+|3|It can be operated through buttons|
+|4|One item it can dispense at a time|
 |5|Light indication or sound|
 |6|LCD |
 |7|Some Special features like temperature Monitoring Device|
