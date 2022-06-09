@@ -3,7 +3,7 @@
 A Belgaum based small scale industry wishes to have an automatic first aid dispensing system.
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |-----|---------|-------|---------|--------|----------|
-|01|Machine should be automated or manual?|semi-automated|yes|
+|01|Machine should be automatic or manual?|Automatic|yes|
 |02|Fixed or portable?|portable||yes|
 |03|What is mode of power supply?|battery|yes|
 |04|What number of compartments would you like to have?|4|||yes|
@@ -24,7 +24,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 
 
 ### Problem Definition 1.1:
-Make a semi-automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
+Make a Automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
 
 
  ### Basic Survey and Requirements
@@ -40,9 +40,9 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |SL.NO.|Objectives|
 |------|----------|
 |1|Automatic OR Manual Machine|
-|2|Aesthetics(should be made out using acrylic sheet)|
-|3|Should hold bandages and few types of pills and temperature sensing|
-|4|belt and motor mechanism|
+|2|Aesthetics|
+|3|Should hold bandages and few types of pills and Temperature sensing|
+|4|Belt and motor Mechanism for Dispensing|
 ### Identify Constraints
 |SL.NO.|Constraints|
 |------|-----------|
