@@ -14,7 +14,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |09|Mode of control command?|keys/buttons||yes|
 |10|What material should the outerbody be made of?|acrylic sheet|yes|
 |11|What mechanism would you prefer?|belt/motor |yes|
-|12|What should be  the size of machine?|2*2*2cubic feet|||yes|
+|12|What should be  the size of machine?|2 cubic feet|||yes|
 |13|Time constraint for each dispensing?|30-45 seconds|||yes|
 |14|What is the budget?|Rs 3500|||yes|
 |15|Time limit for end product?|60 days|||yes|
