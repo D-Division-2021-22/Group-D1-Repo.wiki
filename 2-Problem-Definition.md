@@ -32,7 +32,7 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |1|Automatic OR Manual Machine|
 |2|Aesthetics(should be made out using acrylic sheet)|
 |3|Should hold bandages and few typers of pills and temp. Sensing|
-|4||belt and motor mechanism|
+|4|belt and motor mechanism|
 ### Identify Constraints
 |SI.NO.|Constraints|
 |------|-----------|
