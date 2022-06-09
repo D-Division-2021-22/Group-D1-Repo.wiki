@@ -36,7 +36,7 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |SL.NO.|Constraints|
 |------|-----------|
 |1|Cost of the machine should be less than rupees 3500|
-|2|2 Cubic Feet Volume|
+|2|2 Cubic Feet (Volume)|
 |3|Machine should be transparent (all the items must be visible)|
 |4|Atleast 4 components should be in the machine at a time|
 |5|It must be made within 60 Days|
