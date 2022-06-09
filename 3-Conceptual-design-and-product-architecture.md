@@ -27,7 +27,7 @@
                       
 |OBJECTIVES|WEIGHTS|
 |----------|-------|
-|Safety|6|
+|Safety|9|
 |Ease of use|6|
 |Cost|5|
 |Use of standard parts|8|
@@ -36,14 +36,14 @@
 ### TASK2-PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN                 
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|-------|--------|
-|Safety|6|++|++|++|datum|
+|Safety|9|++|++|++|datum|
 |Ease of use|6|0|0|0|datum|
 |Portability|3|+|-|+|datum|
 |Use of standard parts|8|++|+|+|datum|
 |Cost|5|--|+|-|datum|
-|score(+)||31|25|23|--|
-|score(-)||-10|-3|-5|--|
-|Total||21|22|18|0|
+|score(+)||37|31|29|--|
+|score(-)||10|3|5|--|
+|Total||27|28|24|0|
 
 # SUBSYSTEM INTERACTION DETAILS
 |pill dispensing |Temperature monitoring |Bandage dispensing |Indications|
