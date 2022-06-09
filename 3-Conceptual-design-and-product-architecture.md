@@ -71,7 +71,8 @@
 |Material||||
 
 ### Task3-Justification for the scores given
-![Screenshot (6)](https://user-images.githubusercontent.com/105409974/172693916-c2c4eafd-9a85-4800-8305-92fc05b33c68.png)
+
+![Screenshot (6)](https://user-images.githubusercontent.com/105409974/172757381-68653f40-c182-48c1-9124-7d5a7f317e27.png)
 
 
 
