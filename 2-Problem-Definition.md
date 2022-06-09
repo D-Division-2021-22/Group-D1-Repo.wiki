@@ -6,7 +6,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |01|Machine should be automated or manual?|semi-automated|yes|
 |02|Fixed or portable?|portable||yes|
 |03|What is mode of power supply?|battery|yes|
-|04|What number of compartments would you like to have?|minimum 4|||yes|
+|04|What number of compartments would you like to have?|4|||yes|
 |05|How many items should be dispensed at once?|one at once|||yes|
 |06|Any special features?|it should also measure temperature||yes|
 |07|What all components need to be fitted?|bandages and few types of pills|yes|
@@ -39,7 +39,7 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |3|Machine should be transparent (all the items must be visible)|
 |4|Atleast 4 components should be in the machine at a time|
 |5|It must be made within 60 Days|
-### Establish Fuctions
+### Establish Functions
 |SI NO.|Functions|
 |------|---------|
 |1|Portable or wall mounted|
