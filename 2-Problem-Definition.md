@@ -22,7 +22,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 
 
 
-### Problem Definition version 1.1:
+### Problem Definition 1.1:
 Make a semi-automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
 
 ### Identifying Clients Objectives
