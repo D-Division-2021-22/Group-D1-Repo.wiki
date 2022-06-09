@@ -14,7 +14,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |09|Mode of control command?|keys/buttons||yes|
 |10|What material should the outerbody be made of?|acrylic sheet|yes|
 |11|What mechanism would you prefer,belt or motor?|anything is ok|yes|
-|12|What should be  the size of machine?|2 cubic feet|||yes|
+|12|What should be  the size of machine?|2*2 cubic feet||yes|
 |13|Time constraint for each dispensing?|30-45 seconds|||yes|
 |14|What is the budget?|Rs 3500|||yes|
 |15|Time limit for end product?|60 days|||yes|
@@ -30,7 +30,9 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |SL.NO.|Objectives|
 |------|----------|
 |1|Automatic OR Manual Machine|
-|2|Cosmetic Construction|
+|2|Aesthetics(should be made out using acrylic sheet)|
+|3|Should hold bandages and few typers of pills and temp. Sensing|
+|4||belt and motor mechanism|
 ### Identify Constraints
 |SI.NO.|Constraints|
 |------|-----------|
