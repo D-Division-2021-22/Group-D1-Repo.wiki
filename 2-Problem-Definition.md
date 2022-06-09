@@ -65,5 +65,5 @@ Make a Automatic device(medical kit) which is automated,wall mounted, which shou
 
 
 ###  PROBLEM DEFINITION 1.2
-A semiautomated medical kit dispensing machine that runs on battery, stores upto four different kinds of medicines,dispenses bandage and measures temperature .It should be portable.Outer body is made of acrylic sheets and should run on keys/buttons.It should indicate through lights or sound if measured temperature is not within normal range and even when the stock is about to be emptied.It should also have an LCD in order to display input and output commands. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
+An Automatic medical kit dispensing machine that runs on battery, stores upto four different kinds of medicines,dispenses bandage and measures temperature .It should be portable.Outer body is made of acrylic sheets and should run on keys/buttons.It should indicate through lights or sound if measured temperature is not within normal range and even when the stock is about to be emptied.It should also have an LCD in order to display input and output commands. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
