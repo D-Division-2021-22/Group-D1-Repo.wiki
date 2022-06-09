@@ -31,10 +31,8 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |------|-----------------------|-----------|
 |1|Weight of the Machine|(Lightweight) It should be easy to carry around|
 |2|Dispensing|Dispense one item at a time|
-
-
-
-
+|3|Cost|Machine should be buit within the budget|
+|4|Materials to be used|Materials used should be light weight and Eco Friendly(Acrylic Sheet)|
 
 
 ### Identifying Clients Objectives
