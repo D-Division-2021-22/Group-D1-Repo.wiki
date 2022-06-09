@@ -29,8 +29,8 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
  ### Basic Survey and Requirements
 |SI.NO.|Objectives|
 |------|----------|
-|1|Weight of the Machine|(Lightweight) It should be easy to carry around
-|2|Dispensing|Dispense one item at a time
+|1|Weight of the Machine|(Lightweight) It should be easy to carry around|
+|2|Dispensing|Dispense one item at a time|
 
 
 
