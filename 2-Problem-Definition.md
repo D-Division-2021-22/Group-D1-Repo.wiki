@@ -30,10 +30,10 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |------|----------|
 |1|Automatic OR Manual Machine|
 |2|Aesthetics(should be made out using acrylic sheet)|
-|3|Should hold bandages and few typers of pills and temp. Sensing|
+|3|Should hold bandages and few types of pills and temperature sensing|
 |4|belt and motor mechanism|
 ### Identify Constraints
-|SI.NO.|Constraints|
+|SL.NO.|Constraints|
 |------|-----------|
 |1|Cost of the machine should be less than rupees 3500|
 |2|2 Cubic Feet Volume|
@@ -41,10 +41,10 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 |4|Atleast 4 components should be in the machine at a time|
 |5|It must be made within 60 Days|
 ### Establish Functions
-|SI NO.|Functions|
+|SL NO.|Functions|
 |------|---------|
 |1|Portable or wall mounted|
-|2|Battery based or Electrcity Based|
+|2|Battery based or Electricity Based|
 |3|It should be operated through buttons|
 |4|How much it can dispense at a time|
 |5|Light indication or sound|
@@ -53,5 +53,5 @@ Make a semi-automatic device(medical kit) which is automated,wall mounted, which
 
 
 ###  PROBLEM DEFINITION 1.2
-A semiautomated medical kit dispensing machine that runs on battery,stores upto four different kinds of medicines,dispenses bandage and measures temperature .It should be portable and should measure temperature of user .Outer body is made of acrylic sheets and should run on keys/buttons.It should indicate through lights or sound if measured temperature is not within normal range and even when the stock is about to be emptied.It should also have an LCD in order to display input and output commands. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
+A semiautomated medical kit dispensing machine that runs on battery, stores upto four different kinds of medicines,dispenses bandage and measures temperature .It should be portable and should measure temperature of user .Outer body is made of acrylic sheets and should run on keys/buttons.It should indicate through lights or sound if measured temperature is not within normal range and even when the stock is about to be emptied.It should also have an LCD in order to display input and output commands. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
