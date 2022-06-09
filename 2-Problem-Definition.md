@@ -5,7 +5,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |-----|---------|-------|---------|--------|----------|
 |01|Machine should be automatic or manual?|Automatic|yes|
 |02|Fixed or portable?|portable||yes|
-|03|What is mode of power supply?|battery|yes|
+|03|What is mode of power supply?|Power based and Battery|yes|
 |04|What number of compartments would you like to have?|4|||yes|
 |05|How many items should be dispensed at once?|one at once|||yes|
 |06|Any special features?|it should also measure temperature||yes|
