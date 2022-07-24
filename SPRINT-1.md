@@ -4,3 +4,10 @@
 ### Bandage roll
 ![git](https://user-images.githubusercontent.com/105409974/180615009-01fed6f4-420d-4eff-858b-58c9655be134.png)
 :
+
+### PILL DISPENSING:
+## 1.Pill holding slots
+![image](https://user-images.githubusercontent.com/105409993/180658654-0a4e88d5-e171-4912-85dd-4d0b70972720.png)
+## 2. Pill dispensing model
+![image](https://user-images.githubusercontent.com/105409993/180658693-9c677caf-8258-4899-93c7-5a3a42a70195.png)
+
