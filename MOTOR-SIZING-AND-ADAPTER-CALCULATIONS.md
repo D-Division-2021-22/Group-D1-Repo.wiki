@@ -2,7 +2,7 @@
 ### Mass=0.5 Kg
 ### Torque=Fxr=0.1x10=1 Nm
 ##  Motor Sizing:
-### Stepper Motor:4-5V Adapter,2 Amp.
+### Stepper Motor:5V Adapter,2 Amp.
 # Bandage Dispensing:
 ### Mass=0.12 Kg
 ### Torque=Fxr=0.07x2.5=0.175 Nm
