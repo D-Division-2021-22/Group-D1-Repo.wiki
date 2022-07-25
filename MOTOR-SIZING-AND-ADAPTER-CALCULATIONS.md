@@ -11,5 +11,7 @@
 # Model:
 ### Mass=10 Kg
 ### Torque=Fxr=6x20=120 Nm
+## Motor Sizing:
+### 2 Dc Motors:12 V Adapter,500 rpm.
 
 
