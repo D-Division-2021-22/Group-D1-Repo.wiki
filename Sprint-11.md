@@ -1,9 +1,12 @@
 3D modelling through autodesk inventor application.
-|Pill dispensing| Bandage dispensing and temperature sensing| Bot |
-|---------------|-------------------------------------------|-----|
+## Pill dispensing
 
 
-|![Screenshot (25)](https://user-images.githubusercontent.com/105409974/185954256-8beb3ac7-892c-4460-bf93-6e0034da9423.png)|![Screenshot (22)](https://user-images.githubusercontent.com/105409974/185954342-ed43f040-f384-4bb1-a5f7-673c62629de8.png)|![Screenshot (27)](https://user-images.githubusercontent.com/105409974/185954413-d5477331-7ee6-41a4-b3d4-7b96ac9a01ff.png)|
+![Screenshot (25)](https://user-images.githubusercontent.com/105409974/185954256-8beb3ac7-892c-4460-bf93-6e0034da9423.png)
+## Bandage and temperature sensing
+![Screenshot (22)](https://user-images.githubusercontent.com/105409974/185954342-ed43f040-f384-4bb1-a5f7-673c62629de8.png)
+## Bot model
+![Screenshot (27)](https://user-images.githubusercontent.com/105409974/185954413-d5477331-7ee6-41a4-b3d4-7b96ac9a01ff.png)
 
 ## Complete 3D model
 
