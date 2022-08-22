@@ -24,7 +24,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 
 
 ### Problem Definition 1.1:
-Make a Automatic device(medical kit) which is automated,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera,indication light) and secured payment methods within time limit of 60 days.
+Make a Automatic device(medical kit) which is automated ,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera ,indication light) and secured payment methods within time limit of 60 days.
 
 
  ### Basic Survey and Requirements
@@ -37,14 +37,14 @@ Make a Automatic device(medical kit) which is automated,wall mounted, which shou
 
 
 ### Identifying Clients Objectives
-|SL.NO.|Objectives|
+|SL.NO.| Objectives|
 |------|----------|
 |1|Automatic OR Manual Machine|
 |2|Aesthetics|
 |3|Should hold bandages and few types of pills and Temperature sensing|
 |4|Belt and motor Mechanism for Dispensing|
 ### Identify Constraints
-|SL.NO.|Constraints|
+|SL.NO.| Constraints|
 |------|-----------|
 |1|Cost of the machine should be less than rupees 3500|
 |2|Dimensions 2X2X2 ft|
@@ -52,18 +52,17 @@ Make a Automatic device(medical kit) which is automated,wall mounted, which shou
 |4|Atleast 4 components should be in the machine at a time|
 |5|It must be made within 60 Days|
 ### Establish Functions
-|SL NO.|Functions|
+|SL NO.| Functions|
 |------|---------|
 |1|Portable|
 |2|Battery based/Electricity Based|
 |3|It can be operated through buttons|
 |4|One item it can dispense at a time|
-|5|Light indication or sound|
-|6|LCD |
-|7|Some Special features like temperature Monitoring Device|
-|8|5-6 Hrs battery backup on battery|
+|5|LCD |
+|6|Some Special features like temperature Monitoring Device|
+|7|2-3 Hours battery backup on battery|
 
 
 ###  PROBLEM DEFINITION 1.2
-An Automatic medical kit dispensing machine that runs on battery, stores upto four different kinds of medicines,dispenses bandage and measures temperature .It should be portable.Outer body is made of acrylic sheets and should run on keys/buttons.It should indicate through lights or sound if measured temperature is not within normal range and even when the stock is about to be emptied.It should also have an LCD in order to display input and output commands. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
+Design an automatic medical kit dispensing machine that runs on ac mains, stores up to four different kinds of medicines ,dispenses bandage as per requirement. Outer body is made of acrylic sheet. Pill dispenses with IR sensing .A temperature sensor is fixed along with  LCD in order to display temperature measured. Machine should be portable and movement is controlled by bluetooth. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
