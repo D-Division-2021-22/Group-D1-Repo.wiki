@@ -13,7 +13,8 @@
 
 # Temperature Sensing:
 ## Temperature Sensing model
-<img src="https://user-images.githubusercontent.com/105410073/180659828-9bdbe861-c1db-4961-9a6e-fb6cc368c859.jpg" width="450" height="500">
+<img src="https://user-images.githubusercontent.com/105410073/185868958-99852314-917e-4975-bb83-5a4d52e7eedb.png" width="600" height="500">
+
 
 
 
