@@ -11,13 +11,6 @@
 ## 2. Pill dispensing model
 ![image](https://user-images.githubusercontent.com/105409993/180658693-9c677caf-8258-4899-93c7-5a3a42a70195.png)
 
-# Temperature Sensing:
-## Temperature Sensing model
-<img src="https://user-images.githubusercontent.com/105410073/185868958-99852314-917e-4975-bb83-5a4d52e7eedb.png" width="600" height="500">
-
-
-
-
 
 
 
