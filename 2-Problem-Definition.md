@@ -41,15 +41,15 @@ Make a Automatic device(medical kit) which is automated ,wall mounted, which sho
 |------|----------|
 |1|Automatic OR Manual Machine|
 |2|Aesthetics|
-|3|Should hold bandages and few types of pills and Temperature sensing|
+|3|Should hold bandages and few types of pills and temperature sensing|
 |4|Belt and motor Mechanism for Dispensing|
 ### Identify Constraints
 |SL.NO.| Constraints|
 |------|-----------|
 |1|Cost of the machine should be less than rupees 3500|
-|2|Dimensions 2X2X2 ft|
+|2|Dimensions 2ftX2ftX2ft|
 |3|Machine should be transparent (all the items must be visible)|
-|4|Atleast 4 components should be in the machine at a time|
+|4|Each slot should atleast hold four pills|
 |5|It must be made within 60 Days|
 ### Establish Functions
 |SL NO.| Functions|
