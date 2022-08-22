@@ -23,16 +23,14 @@ Medicine Storage|![b18a72c4-0ab7-46c3-b6d7-9622ae8d1cee](https://user-images.git
 Concept Design 1 (ROHINI)
 ![ROHINI](https://user-images.githubusercontent.com/105409609/172774376-7109b8cf-98d6-4846-ac92-31c23db3da75.jpg)
 
-
 Concept Design 2 (ABHI)
-![ABHI](https://user-images.githubusercontent.com/105409609/172774435-77c24446-1288-40e1-bde2-ba674c75ba80.jpg)
-
+![ABHI](https://user-images.githubusercontent.com/105409974/185981600-909a6513-c041-433a-9fd9-7bb3c179202f.jpg)
 
 Concept Design 3 (BRUNDA)
 ![BRUNDA](https://user-images.githubusercontent.com/105409609/172774409-525b2636-11e0-4611-9281-bb6ddf1c99c1.jpg)
 
 Concept Design 4 (PARTH)
-![Parth](https://user-images.githubusercontent.com/105409609/172774133-9a621e99-634e-4f07-887d-931f7c6d4f73.jpg)
+![PARTH](https://user-images.githubusercontent.com/105409609/172774133-9a621e99-634e-4f07-887d-931f7c6d4f73.jpg)
 
 
 
