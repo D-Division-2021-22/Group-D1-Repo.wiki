@@ -64,5 +64,5 @@ Make a Automatic device(medical kit) which is automated ,wall mounted, which sho
 
 
 ###  PROBLEM DEFINITION 1.2
-Design an automatic medical kit dispensing machine that runs on ac mains, stores up to four different kinds of medicines ,dispenses bandage as per requirement. Outer body is made of acrylic sheet. Pill dispenses with IR sensing .A temperature sensor is fixed along with  LCD in order to display temperature measured. Machine should be portable and movement is controlled by bluetooth. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
+Design an automatic medical kit dispensing machine that runs on ac mains, stores up to four different kinds of medicines ,dispenses bandage as per requirement. Outer body is made of acrylic sheet. Pill dispenses with IR sensing .A temperature sensor is fixed along with  LCD in order to display temperature measured. All these parts are fixed over bot consisting of 2 dc motors along with bluetooth and it is controlled by app. Machine should be of size 2 cubic feet, made under rupees 3500 and be ready by 60 days.
 
