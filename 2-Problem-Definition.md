@@ -24,7 +24,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 
 
 ### Problem Definition 1.1:
-Make a Automatic device(medical kit) which is automated ,wall mounted, which should include maximum medical items, and size should not exceed 2 cubic feet, within the range of 3500, which should have all security measures (camera ,indication light) and secured payment methods within time limit of 60 days.
+Make an Automatic first aid dispensing kit  which is portable, performs pill dispensing, bandage dispensing ,body temperature monitoring sensor and display and size should not exceed 2 cubic feet, made within the range of Rs.3500  within 60 days.
 
 
  ### Basic Survey and Requirements
@@ -49,7 +49,7 @@ Make a Automatic device(medical kit) which is automated ,wall mounted, which sho
 |1|Cost of the machine should be less than rupees 3500|
 |2|Dimensions 2ftX2ftX2ft|
 |3|Machine should be transparent (all the items must be visible)|
-|4|Each slot should atleast hold four pills|
+|4|Each slot should at least hold four pills|
 |5|It must be made within 60 Days|
 ### Establish Functions
 |SL NO.| Functions|
@@ -58,9 +58,8 @@ Make a Automatic device(medical kit) which is automated ,wall mounted, which sho
 |2|Battery based/Electricity Based|
 |3|It can be operated through buttons|
 |4|One item it can dispense at a time|
-|5|LCD |
-|6|Some Special features like temperature Monitoring Device|
-|7|2-3 Hours battery backup on battery|
+|5|Some Special features like temperature Monitoring Device|
+|6|2-3 Hours battery backup on battery|
 
 
 ###  PROBLEM DEFINITION 1.2
