@@ -1,10 +1,10 @@
 # ENGINEERING DESIGN 2
 # Function tree
-![Screenshot (7)](https://user-images.githubusercontent.com/105410073/187925066-29cedeba-10c1-4756-a8af-b00f507b82d6.png)
+![Screenshot (15)](https://user-images.githubusercontent.com/105410073/188170048-b7cd2aa7-d85e-4452-8327-7242aef3cebb.png)
 
 
 # Function clustering
-![Screenshot (9)](https://user-images.githubusercontent.com/105410073/187925093-b188bbfa-43c4-458f-a8e8-13d0931f257d.png)
+![Screenshot (18)](https://user-images.githubusercontent.com/105410073/188170129-7140cb89-50d8-48d2-96f3-7c77cd4407d1.png)
 
 
 # Morphological Chart
