@@ -17,9 +17,7 @@ A Belgaum based small scale industry wishes to have an automatic first aid dispe
 |12|Time constraint for each dispensing?|30-45 seconds|||yes|
 |13|What is the budget?|Rs 3500|||yes|
 |14|Time limit for end product?|60 days|||yes|
-|15|Any indications after temperature measuring?|beep sound or led lights to indicate whether it's normal or not||yes|
-|16|Any indications after emptying of medicines?|yes||yes|
-|17|Backup hours on Battery|5-6 Hrs||Yes|
+|15|Backup hours on Battery|5-6 Hrs||Yes|
 
 
 
